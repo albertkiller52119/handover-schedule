@@ -77,6 +77,7 @@ li{margin:0 0 4px}
 .td{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;cursor:pointer;font-size:15px;line-height:1.55}
 .td input{width:17px;height:17px;margin:3px 0 0;accent-color:var(--ink)}
 .td input:checked+span{color:var(--mute);text-decoration:line-through}
+.ro .ck,.ro .td{cursor:default}.ro .ck input,.ro .td input{visibility:hidden}.ro .prog,.ro .th small,.ro .own{display:none}
 .min{font-style:normal;font-size:12px;border:1px solid var(--line);padding:0 5px;margin-right:6px;white-space:nowrap}
 .tag{display:inline-block;font-size:13px;border:1px solid var(--ink);padding:1px 8px;margin:0 6px 6px 0;border-radius:2px}
 /* 表格與方塊 */
@@ -127,7 +128,7 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2p
 <section class="band con" id="prep">
 <div class="in">
 <h2>交接前，先備好這 5 件事</h2>
-<p class="sub">勾選會記在這台電腦上。補資料照日期排，趕在當天交接前就好。</p>
+<p class="sub"><span class="own">勾選只有睿澤能用，會記在這台電腦上。</span>補資料照日期排，趕在當天交接前就好。</p>
 <div class="prog"><span id="pt">0 / 5 完成</span><div class="pbar"><i id="pb"></i></div></div>
 <div class="grid" id="prepList"></div>
 </div>
@@ -136,7 +137,7 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2p
 <section class="band" id="sessions">
 <div class="in">
 <h2>三天交接</h2>
-<p class="sub">每天都發日曆邀請給世峰和芊樂。驗收看的是世峰「自己做一次」，不是聽懂就好。下面每天都列出睿澤會前要備的東西、當天的順序和時間、會後要收尾的事，可以邊做邊勾。</p>
+<p class="sub">每天都發日曆邀請給世峰和芊樂。驗收看的是世峰「自己做一次」，不是聽懂就好。下面每天都列出睿澤會前要備的東西、當天的順序和時間、會後要收尾的事<span class="own">，可以邊做邊勾</span>。</p>
 <div id="sesList"></div>
 </div>
 </section>
@@ -262,6 +263,10 @@ document.getElementById('sesList').innerHTML=ses.map((s,n)=>`<article class="ses
 const cnt=()=>ses.forEach((s,n)=>{const d=Object.keys(ts).filter(k=>ts[k]&&k.startsWith(n+'')&&!/^\d\d/.test(k)).length;document.querySelector(`[data-c="${n}"]`).textContent=`${d} / ${tot(s)} 完成`});
 document.querySelectorAll('.td input').forEach(c=>c.addEventListener('change',()=>{ts[c.dataset.k]=c.checked;try{localStorage.setItem(TK,JSON.stringify(ts))}catch(e){}cnt()}));
 cnt();
+let own=location.protocol==='file:';try{own=own||localStorage.getItem('gjm-owner')==='1'}catch(e){}
+const lock=()=>{document.documentElement.classList.toggle('ro',!own);document.querySelectorAll('.ck input,.td input').forEach(c=>c.disabled=!own)};lock();
+const ownKey=new URLSearchParams(location.search).get('k');
+if(ownKey&&window.crypto&&crypto.subtle){crypto.subtle.digest('SHA-256',new TextEncoder().encode(ownKey)).then(b=>{const h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');if(h==='980a2cf32344104d3402bed227dd8d63934d5a1deee01ca8f63f8273a5d0375f'){own=true;try{localStorage.setItem('gjm-owner','1')}catch(e){}lock()}history.replaceState(null,'',location.pathname+location.hash)})}
 }
 </script>
 </body>
