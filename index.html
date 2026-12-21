@@ -5,71 +5,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>國教盟交接排程</title>
-<meta name="claude:search" content="國教盟秘書處業務交接排程與前置作業清單。以甘特式時間軸呈現 12 月到 1 月的交接場次、1/1 生效日與 1 月過渡期，每場列出交接人要先準備什麼、接手人當天要做到什麼。黑白灰的建築專刊風格，以黃色標出生效日，可勾選前置作業，並附固定 IP 網路移機的步驟表。">
+<meta name="claude:search" content="國教盟秘書處業務交接排程：12/22–12/24 三天交接、1/1 生效、1 月過渡期與固定 IP 網路移機。甘特式時間軸，每天列出講什麼、先準備什麼、世峰要做到什麼，前置作業可勾選。黑白灰版面，以黃色標出生效日。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--mute:light-dark(#5b5b57,#a9a9a4);--con:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#bdbdb8,#3c3c39);--y:#ffe600;--yi:#111}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededeb);--mute:light-dark(#5b5b57,#a9a9a4);--con:light-dark(#ececea,#242422);--line:light-dark(#c9c9c4,#3c3c39);--y:#ffe600;--yi:#111}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Hanken Grotesk","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,4.5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1160px;margin:0 auto}
 .con{background:var(--con)}
-h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:500;margin:0 0 10px}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:500;margin:0 0 8px}
-h3{font-size:19px;margin:0 0 6px;font-weight:700}
-p{margin:0 0 12px;max-width:70ch}
-.lead{color:var(--mute);font-size:17px}
-.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin:18px 0 0;font-size:15px}
-.meta b{display:block;font-size:13px;color:var(--mute);font-weight:500}
-nav{display:flex;gap:6px 20px;flex-wrap:wrap;font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:22px}
-nav a{color:var(--ink)}
-/* timeline */
-.tl{margin-top:30px;border-top:2px solid var(--ink)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.08;font-weight:500;margin:0 0 10px;letter-spacing:.01em}
+h2{font-size:clamp(23px,3vw,30px);line-height:1.2;font-weight:500;margin:0 0 6px}
+h3{font-size:18px;line-height:1.35;margin:0 0 6px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+.lead{color:var(--mute);font-size:17px;margin-bottom:0}
+.sub{color:var(--mute)}
+.kick{font-size:13px;letter-spacing:.12em;color:var(--mute);margin:0 0 6px}
+/* 現況 */
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin-top:22px}
+.stat div{background:var(--bg);padding:12px 16px}
+.stat b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.stat strong{font-size:18px;font-weight:500;line-height:1.35;display:block}
+.stat small{color:var(--mute);font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 26px;margin:14px 0 0;font-size:15px;color:var(--mute)}
+.meta span b{color:var(--ink);font-weight:500}
+/* 時間軸 */
+.tl{--lw:clamp(118px,22vw,240px);margin-top:30px;border-top:2px solid var(--ink)}
 .axis{position:relative;height:30px;margin-left:var(--lw);font-size:13px;color:var(--mute)}
 .axis span{position:absolute;top:6px;transform:translateX(-50%);white-space:nowrap}
-.row{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line);min-height:48px}
-.tl{--lw:clamp(120px,24vw,260px)}
-.lab{padding:8px 12px 8px 0;font-size:15px;line-height:1.3}
+.axis .k{color:var(--ink);font-weight:700}
+.row{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line);min-height:46px}
+.lab{padding:7px 12px 7px 0;font-size:15px;line-height:1.3}
 .lab small{display:block;color:var(--mute);font-size:13px}
-.trk{position:relative;height:48px}
-.bar{position:absolute;top:12px;height:24px;background:var(--ink);border-radius:2px}
+.trk{position:relative;height:46px}
+.bar{position:absolute;top:12px;height:22px;background:var(--ink);border-radius:2px}
 .bar.soft{background:var(--mute)}
 .bar.out{background:none;border:2px solid var(--ink)}
 .go{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--ink)}
-.flag{background:var(--y);color:var(--yi);font-weight:700;padding:10px 14px;display:inline-block;margin-top:18px;font-size:16px}
-.nowl{position:absolute;top:0;bottom:0;border-left:1px dashed var(--mute)}
-/* checklist */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2px;margin-top:22px;background:var(--line);border:2px solid var(--ink)}
-.ck{background:var(--bg);padding:16px 18px;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;cursor:pointer}
-.ck input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--ink)}
+.now{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:18px;height:10px;margin-right:6px;vertical-align:-1px;background:var(--ink)}
+.legend i.soft{background:var(--mute)}.legend i.out{background:none;border:2px solid var(--ink)}.legend i.dash{width:0;height:12px;background:none;border-left:1px dashed var(--mute)}
+.flag{background:var(--y);color:var(--yi);font-weight:700;padding:10px 14px;display:inline-block;margin-top:18px}
+nav{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:22px}
+nav a{color:var(--ink);text-underline-offset:3px}
+/* 前置作業 */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2px;margin-top:18px;background:var(--line);border:2px solid var(--ink)}
+.ck{background:var(--bg);padding:15px 18px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;cursor:pointer}
+.ck input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--ink)}
 .ck b{display:block;font-size:16px}
 .ck span{color:var(--mute);font-size:15px}
-.ck.done b{text-decoration:line-through}
-.prog{display:flex;align-items:center;gap:14px;margin-top:16px;font-size:15px}
+.ck.done b{text-decoration:line-through;color:var(--mute)}
+.prog{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:15px}
 .pbar{flex:1;max-width:420px;height:10px;background:var(--bg);border:1px solid var(--ink)}
 .pbar i{display:block;height:100%;background:var(--ink);width:0}
-/* sessions */
-.ses{border-top:2px solid var(--ink);padding:22px 0 26px;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px}
-.when{font-size:clamp(28px,4vw,40px);line-height:1;font-weight:500}
-.when small{display:block;font-size:15px;color:var(--mute);margin-top:8px;line-height:1.4}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:12px}
+/* 三天 */
+.ses{border-top:2px solid var(--ink);padding:22px 0 26px;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px}
+.when{font-size:clamp(30px,4vw,42px);line-height:1;font-weight:500}
+.when small{display:block;font-size:15px;color:var(--mute);margin-top:8px;line-height:1.45}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px 22px;margin-top:12px}
 .cols h4{font-size:14px;margin:0 0 6px;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:4px}
+.cols .ok h4{border-bottom:2px solid var(--y)}
 ul{margin:0;padding-left:1.15em}
 li{margin:0 0 4px}
 .tag{display:inline-block;font-size:13px;border:1px solid var(--ink);padding:1px 8px;margin:0 6px 6px 0;border-radius:2px}
-@media(max-width:640px){.ses{grid-template-columns:1fr}.axis span:not(.k){display:none}.tl{--lw:110px}.bar{min-width:6px}}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:20px}
+/* 表格與方塊 */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 28px;margin-top:20px}
 .box{border-top:2px solid var(--ink);padding-top:12px}
+.box p{margin:0}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--mute);font-weight:500}
+th{font-size:13px;color:var(--mute);font-weight:500;border-bottom:2px solid var(--ink)}
+tr.past td{color:var(--mute)}
+td.nw,#net td:last-child,#jan td:nth-child(3){white-space:nowrap}
 .scroll{overflow-x:auto}
 footer{font-size:13px;color:var(--mute)}
 a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:640px){.ses{grid-template-columns:1fr;gap:10px}.axis span:not(.k){display:none}.tl{--lw:108px}.bar{min-width:6px}td.nw,#net td:last-child,#jan td:nth-child(3){white-space:normal}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -77,57 +93,59 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2p
 
 <header class="band">
 <div class="in">
-<h1>國教盟秘書處交接排程</h1>
-<p class="lead">壓縮成 3 天交完：12/22（二）上午、12/23（三）下午、12/24（四）下午。1/1 起世峰正式接手，1 月睿澤在旁陪跑。2026/12/21 更新。</p>
-<p><b>目前進度（12/21）：</b>16 項已交辦 4 項（25%）；前置作業進行中；網路移機羅總已同意、已問過中華電信（可用 Email 線上申辦，12/30 前要送件），已寄信給管理部 Perrine；施工日已和事務主任 Titan 約好：<b>12/31（四）13:30 中華電信施工，1/4（一）內部佈線＋測通</b>。下一步是盡快送申請書（目標 12/22–23）。</p>
-<div class="meta">
-<div><b>交接人</b>李睿澤</div>
-<div><b>接手人</b>洪世峰</div>
-<div><b>確認</b>李芊樂</div>
-<div><b>依據</b>12/18 理事長王瀚陽交接會議</div>
+<p class="kick">國教行動聯盟・秘書處</p>
+<h1>業務交接排程</h1>
+<p class="lead">三天交完，1/1 起由世峰接手，1 月睿澤在旁陪跑。</p>
+
+<div class="stat" aria-label="目前進度">
+<div><b>交接進度</b><strong>16 項已交辦 4 項</strong><small>其餘 12 項在三天內交完</small></div>
+<div><b>下一場</b><strong>12/22（二）10:00</strong><small>第 1 天：共通基礎＋會務收發</small></div>
+<div><b>網路移機</b><strong>12/22–23 送申請書</strong><small>12/31 施工，1/4 測通</small></div>
 </div>
+<p class="meta"><span>交接 <b>李睿澤</b></span><span>接手 <b>洪世峰</b></span><span>確認 <b>李芊樂</b></span><span>依據 12/18 理事長交接會議</span><span>12/21 更新</span></p>
 
 <div class="tl" id="tl" aria-label="交接時間軸">
 <div class="axis" id="axis"></div>
 <div id="rows"></div>
 </div>
-<div class="flag">2027/1/1 生效：日間會議和日常會務由世峰接手，夜間會議暫時由睿澤支援</div>
+<div class="legend"><span><i></i>交接</span><span><i class="out"></i>準備・移機</span><span><i class="soft"></i>1 月過渡期</span><span><i class="dash"></i>今天</span></div>
+<div class="flag">2027/1/1 生效：日間會議和日常會務交給世峰，夜間會議暫由睿澤支援</div>
 
 <nav class="scroll" aria-label="章節">
-<a href="#prep">前置作業</a><a href="#sessions">三天交接</a><a href="#jan">1 月過渡期</a><a href="#net">網路移機</a><a href="#rules">交接原則</a><a href="#ask">待確認</a>
+<a href="#prep">交接前準備</a><a href="#sessions">三天交接</a><a href="#jan">1 月過渡期</a><a href="#net">網路移機</a><a href="#rules">原則與待確認</a>
 </nav>
 </div>
 </header>
 
 <section class="band con" id="prep">
 <div class="in">
-<h2>先做好這 8 件事，交接才會順</h2>
-<p>12/19 到 12/21 完成。順序就是建議的做法：先讓主管點頭，再發邀請，再備資料。</p>
-<div class="prog"><span id="pt">0 / 8 完成</span><div class="pbar"><i id="pb"></i></div></div>
+<h2>交接前，先備好這 5 件事</h2>
+<p class="sub">勾選會記在這台電腦上。補資料照日期排，趕在當天交接前就好。</p>
+<div class="prog"><span id="pt">0 / 5 完成</span><div class="pbar"><i id="pb"></i></div></div>
 <div class="grid" id="prepList"></div>
 </div>
 </section>
 
 <section class="band" id="sessions">
 <div class="in">
-<h2>三天交接：每天講什麼、你備什麼、世峰要做到什麼</h2>
-<p>白天開，每場 60 分鐘，帳務那場 90 分鐘。驗收的重點是世峰「自己做一次」，不是聽懂而已。</p>
+<h2>三天交接</h2>
+<p class="sub">每天都發日曆邀請給世峰和芊樂。驗收看的是世峰「自己做一次」，不是聽懂就好。</p>
 <div id="sesList"></div>
 </div>
 </section>
 
 <section class="band con" id="jan">
 <div class="in">
-<h2>1 月過渡期：世峰主做，你只檢核</h2>
-<div class="scroll" style="margin-top:18px">
+<h2>1 月過渡期：世峰主做，睿澤檢核</h2>
+<div class="scroll" style="margin-top:16px">
 <table class="stack">
-<thead><tr><th>時間</th><th>事項</th><th>誰做</th><th>你的角色</th></tr></thead>
+<thead><tr><th>時間</th><th>事項</th><th>誰做</th><th>睿澤做什麼</th></tr></thead>
 <tbody>
-<tr><td>1/4–1/8</td><td>建 2026_12 月份匯款支出明細、新生命請款（含憑證）</td><td>世峰</td><td>完成後檢核一次，錯誤當面講</td></tr>
-<tr><td>1 月上旬</td><td>116 年度會費催繳</td><td>世峰</td><td>看未繳名單，必要時一起打電話</td></tr>
-<tr><td>1 月（待定）</td><td>理監事會議：等仙美整理完帳冊才開，評估實體</td><td>世峰主辦</td><td>協助準備工作紀要、簡報、財報</td></tr>
-<tr><td>整個 1 月</td><td>夜間會議</td><td>睿澤</td><td>繼續支援，什麼時候交給世峰再議</td></tr>
-<tr><td>1/29 前</td><td>結案：交接確認單全部打勾，呈報芊樂</td><td>睿澤</td><td>寫一段結案說明，附確認單</td></tr>
+<tr><td class="nw">1/4–1/8</td><td>建 12 月份匯款支出明細、新生命請款（含憑證）</td><td>世峰</td><td>做完檢核一次，有錯當面講</td></tr>
+<tr><td class="nw">1 月上旬</td><td>116 年度會費催繳</td><td>世峰</td><td>看未繳名單，需要時一起打電話</td></tr>
+<tr><td class="nw">1 月（待定）</td><td>理監事會議，等仙美的帳冊整理好再開</td><td>世峰主辦</td><td>協助工作紀要、簡報、財報</td></tr>
+<tr><td class="nw">整個 1 月</td><td>夜間會議</td><td>睿澤</td><td>繼續支援，何時交給世峰再議</td></tr>
+<tr><td class="nw">1/29 前</td><td>結案：確認單全部打勾，呈報芊樂</td><td>睿澤</td><td>寫一段結案說明，附上確認單</td></tr>
 </tbody>
 </table>
 </div>
@@ -136,49 +154,45 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2p
 
 <section class="band" id="net">
 <div class="in">
-<h2>電子公文固定 IP 網路：從你這裡移機回公司</h2>
-<p>這條線連著電子公文，現在裝在睿澤家，切換時不能斷。所以要先確認移機後 IP 會不會變，再排施工日，施工當天要測電子公文能不能收發。12/19 羅總已同意由管理部協助移機，芊樂指示開始處理。</p>
-<div class="scroll" style="margin-top:18px">
+<h2>電子公文固定 IP：移機回公司</h2>
+<p class="sub">這條線接電子公文，目前裝在睿澤那邊。羅總已同意由管理部協助，施工日也和管理部約好了。</p>
+<div class="scroll" style="margin-top:16px">
 <table class="stack">
-<thead><tr><th>步驟</th><th>建議時間</th><th>要做什麼</th><th>誰</th></tr></thead>
+<thead><tr><th>步驟</th><th>時間</th><th>要做什麼</th><th>誰</th></tr></thead>
 <tbody>
-<tr><td>0. 請示羅總 ✓</td><td>12/19 完成</td><td>羅總同意由管理部協助辦理移機</td><td>芊樂</td></tr>
-<tr><td>1. 寫信給 Perrine ✓</td><td>12/21 已寄</td><td>已說明移機需求並請管理部提供方便的施工日期與時段。<b>最晚 12/29 要拿到回覆</b>，才趕得上 12/30 前送件；回覆時一併確認 Titan 能否在場</td><td>睿澤</td></tr>
-<tr><td>1-1. 跟 Titan 約施工日 ✓</td><td>12/21 已約定</td><td><b>12/31（四）13:30</b> 中華電信施工，Titan 到場；<b>1/4（一）</b>Titan 做內部佈線＋測通（約一個工作天）</td><td>睿澤＋Titan</td></tr>
-<tr><td>2. 中華電信諮詢 ✓</td><td>12/19 完成</td><td>新址同在臺北市，預設保留原 IP；方案 2M/64K、3 個固定 IP、月租 382 元不變；移機費 500 元，隔月併入電信帳單。365 企業客服說可以用 Email 線上申辦，不用跑門市，但移機要重新綁約 24 個月</td><td>睿澤</td></tr>
-<tr><td>3. 備證件、約施工日</td><td>12/21–12/24</td><td>線路是國教行動聯盟名義，不用過戶。先請理事長同意重新綁約 24 個月，再請理事長提供以下影本：立案證書、統編證明、理事長當選證書、理事長身分證正反面，並在申請書蓋大小章；睿澤附自己的雙證件影本。同時查電子公文系統在哪裡登記這組 IP；施工日已約 12/31 下午</td><td>睿澤＋理事長＋Titan</td></tr>
-<tr><td>4. Email 送出申請</td><td>盡快，目標 12/22–23（硬期限 12/30）</td><td>申請書只填 P1、P2、P4，選「當季優惠方案 YM25」2M/64K 多機型，月租 382 元不變；用印後連同證件掃描，回覆客服信或傳真回傳，15 分鐘後打 0800-080365 確認。目前這版申請書只能用到 12 月底，拖到 1 月就要重新要新版。申請書上註明「IP 優先保留」、寫指定施工日 12/31（四）13:30，並把聯絡人改成世峰</td><td>睿澤</td></tr>
-<tr><td>5. 工程師來電</td><td>12/31 前</td><td>工程師先查測新址，再打電話確認施工時間，以及數據機要帶過去還是換新</td><td>睿澤</td></tr>
-<tr><td>6. 施工與測試</td><td>12/31（四）13:30 施工；1/4（一）佈線＋測通</td><td>新址：八德路二段 174 巷 28 號 2 樓。12/31 Titan 在場；1/4 Titan 佈線測通後，測電子公文收發，確認 IP 沒變；把線路資料交給世峰</td><td>中華電信＋Titan＋睿澤＋世峰</td></tr>
+<tr class="past"><td>已完成 ✓</td><td class="nw">12/19–12/21</td><td>羅總同意；問過中華電信，可用 Email 申辦；和 Perrine、Titan 約好施工日；申請書已填好</td><td>睿澤</td></tr>
+<tr><td>1. 備文件、用印</td><td class="nw">12/22–23</td><td>先請理事長同意重新綁約 24 個月。附上立案證書、統編證明、理事長當選證書、理事長和睿澤的雙證件影本；申請書蓋國教盟大小章</td><td>睿澤＋理事長</td></tr>
+<tr><td>2. Email 送件、打電話確認</td><td class="nw">12/22–23<br>（最晚 12/30）</td><td>回覆客服信附上掃描檔，15 分鐘後打 0800-080365 確認。順便問：月租會不會變（現在繳 341 元，新方案 382 元）、舊址要不要另外拆機</td><td>睿澤</td></tr>
+<tr><td>3. 工程師來電</td><td class="nw">12/31 前</td><td>確認施工時間，數據機帶過去還是換新機</td><td>睿澤</td></tr>
+<tr><td>4. 中華電信施工</td><td class="nw">12/31（四）13:30</td><td>到公司施工，Titan 在場</td><td>Titan</td></tr>
+<tr><td>5. 佈線測通</td><td class="nw">1/4（一）</td><td>Titan 做內部佈線；接通後測電子公文收發、確認 IP 沒變，線路資料交給世峰</td><td>Titan＋世峰</td></tr>
 </tbody>
 </table>
 </div>
-<div class="box" style="margin-top:18px"><h3>注意：IP 不一定保留得住</h3><p>中華電信契約寫明，移機時他們「有權」重新配發固定 IP，客服說的「優先保留」不是保證。所以送件時口頭和書面都要註明「IP 優先保留」，也要先查好：萬一 IP 換了，電子公文那邊要找誰改、要多久。</p></div>
-<p style="margin-top:14px;color:var(--mute);font-size:15px">12/31 下午拆線後到 1/4 測通前（中間有元旦和週末）收不到電子公文，12/31 上午前要先處理完急件。施工時間以中華電信工程師來電確認為準。</p>
-</div>
-</section>
-
-<section class="band" id="rules">
-<div class="in">
-<h2>交接原則：四條就好</h2>
 <div class="two">
-<div class="box"><h3>主管一定在場</h3><p>每場線上交接都發 Google 日曆邀請給芊樂，這是 12/18 會議的決定。</p></div>
-<div class="box"><h3>密碼不落文字</h3><p>帳號清單只寫平台和用途，密碼當面給。交接完提醒世峰改密碼、換綁手機。</p></div>
-<div class="box"><h3>做一次才算會</h3><p>每項驗收都要世峰自己操作一次。有一份 SOP 可以回頭查，就不怕忘。</p></div>
-<div class="box"><h3>對外先講好</h3><p>1/1 前經理事長同意，發訊息告訴重要聯絡人：窗口換成世峰。</p></div>
+<div class="box"><h3>IP 不保證保留</h3><p>契約寫明移機時中華電信可以換 IP，「優先保留」不是保證。送件要寫清楚，也先查好萬一換了，電子公文那邊找誰改。</p></div>
+<div class="box"><h3>會停幾天收不到公文</h3><p>12/31 下午拆線到 1/4 測通前（跨元旦和週末）收不到電子公文。12/31 上午前先把急件處理完。</p></div>
 </div>
 </div>
 </section>
 
-<section class="band con" id="ask">
+<section class="band con" id="rules">
 <div class="in">
-<h2>還要確認的三件事</h2>
+<h2>交接原則</h2>
 <div class="two">
-<div class="box"><h3>仙美的帳冊何時好？</h3><p>決定理監事會議日期，也影響 12 月份帳怎麼建。請理事長幫忙問。</p></div>
-<div class="box"><h3>理監事會議實體誰找場地？</h3><p>如果用實體開，場地、餐點、通知由誰負責要先講好。</p></div>
-<div class="box"><h3>夜間會議支援到何時？</h3><p>建議 1 月底跟芊樂討論，訂一個交給世峰的日期。</p></div>
+<div class="box"><h3>主管一定在場</h3><p>每天都發日曆邀請給芊樂，這是 12/18 會議的決定。</p></div>
+<div class="box"><h3>密碼不寫下來</h3><p>帳號清單只寫平台和用途，密碼當面給。交接完請世峰改密碼、換綁手機。</p></div>
+<div class="box"><h3>做一次才算會</h3><p>每項都要世峰自己操作一次，再搭配 SOP 隨時回頭查。</p></div>
+<div class="box"><h3>對外先講好</h3><p>總驗收後、經理事長同意，通知重要聯絡人：窗口換成世峰。</p></div>
 </div>
-<footer style="margin-top:36px">資料來源：交接清單 v3、12/18 PM 交接會議紀錄、12/18 國教盟秘書處業務交接會議紀錄。日期為建議，以各場日曆邀請為準。</footer>
+
+<h2 style="margin-top:44px">還要問理事長和芊樂的事</h2>
+<div class="two">
+<div class="box"><h3>理監事會議什麼時候開？</h3><p>要等仙美的帳冊。如果實體開，場地、餐點、通知誰負責也要先講好。（問理事長）</p></div>
+<div class="box"><h3>會費通知的聯絡人要改嗎？</h3><p>116 年度會費通知寫的是睿澤，繳費期限到 2/28，會跨過交接。（問理事長）</p></div>
+<div class="box"><h3>夜間會議支援到什麼時候？</h3><p>建議 1 月底和芊樂討論，訂出交給世峰的日期。（問芊樂）</p></div>
+</div>
+<footer style="margin-top:40px">資料來源：交接清單 v3、12/18 交接會議紀錄。日期以日曆邀請為準。</footer>
 </div>
 </section>
 
@@ -187,53 +201,52 @@ a:focus-visible,input:focus-visible{outline:3px solid var(--y);outline-offset:2p
 const D0=new Date(2026,11,19),SPAN=42;
 const d=(m,dd)=>{const y=m===12?2026:2027;return Math.round((new Date(y,m-1,dd)-D0)/864e5)};
 const rows=[
- {l:'前置作業',s:'8 件準備',a:d(12,19),b:d(12,22),c:'out'},
- {l:'第 1 天 共通基礎＋會務收發',s:'12/22（二）上午',a:d(12,22),b:d(12,23)},
- {l:'第 2 天 會費＋帳務',s:'12/23（三）下午',a:d(12,23),b:d(12,24)},
- {l:'第 3 天 兩大會議＋總驗收',s:'12/24（四）下午',a:d(12,24),b:d(12,25)},
- {l:'固定 IP 網路移機',s:'12/22–23 送件，12/31 施工、1/4 測通',a:d(12,21),b:d(1,5),c:'out'},
- {l:'世峰實作月帳',s:'1/4–1/8',a:d(1,4),b:d(1,9),c:'soft'},
- {l:'陪跑與理監事會議',s:'1/11–1/29',a:d(1,11),b:d(1,30),c:'soft'}
+ {l:'交接前準備',s:'12/19–12/21',a:d(12,19),b:d(12,22),c:'out'},
+ {l:'第 1 天',s:'12/22（二）上午',a:d(12,22),b:d(12,23)},
+ {l:'第 2 天',s:'12/23（三）下午',a:d(12,23),b:d(12,24)},
+ {l:'第 3 天・總驗收',s:'12/24（四）下午',a:d(12,24),b:d(12,25)},
+ {l:'網路移機',s:'12/31 施工，1/4 測通',a:d(12,21),b:d(1,5),c:'out'},
+ {l:'世峰自己做月帳',s:'1/4–1/8',a:d(1,4),b:d(1,9),c:'soft'},
+ {l:'陪跑、理監事會議',s:'1/11–1/29',a:d(1,11),b:d(1,30),c:'soft'}
 ];
 const pct=x=>(x/SPAN*100).toFixed(2)+'%';
 const go=pct(d(1,1));
-document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><div class="lab">${r.l}<small>${r.s}</small></div><div class="trk"><div class="go" style="left:${go}"></div><div class="bar ${r.c||''}" style="left:${pct(r.a)};width:${pct(r.b-r.a)}"></div></div></div>`).join('');
+const t=new Date(),tn=Math.floor((new Date(t.getFullYear(),t.getMonth(),t.getDate())-D0)/864e5)+.5;
+const now=tn>=0&&tn<=SPAN?`<div class="now" style="left:${pct(tn)}"></div>`:'';
+document.getElementById('rows').innerHTML=rows.map(r=>`<div class="row"><div class="lab">${r.l}<small>${r.s}</small></div><div class="trk"><div class="go" style="left:${go}"></div>${now}<div class="bar ${r.c||''}" style="left:${pct(r.a)};width:${pct(r.b-r.a)}"></div></div></div>`).join('');
 const ticks=[[12,19],[12,22],[12,25],[12,29],[1,1],[1,4],[1,8],[1,11],[1,18],[1,25],[1,29]];
-const key=['12/22','1/1','1/11','1/29'];
+const key=['12/22','1/1','1/29'];
 document.getElementById('axis').innerHTML=ticks.map(([m,dd])=>`<span class="${key.includes(m+'/'+dd)?'k':''}" style="left:${pct(d(m,dd)+.5)}">${m}/${dd}</span>`).join('');
 
 const prep=[
- ['把排程表給芊樂確認','週一 12/21 上午先呈報，主管點頭再往下走'],
- ['發 3 天的 Google 日曆邀請','世峰＋芊樂：12/22 10:00–12:00、12/23 14:00–16:30、12/24 14:00–16:00'],
- ['建「國教盟交接」資料夾','放排程表、交接清單、SOP，分享給世峰和芊樂'],
- ['每項寫一頁 SOP','做什麼、多久一次、資料在哪、步驟、注意事項、找誰'],
- ['整理帳號清單（不寫密碼）','平台、帳號、用途、綁定的信箱或手機'],
- ['補資料缺口','12/22 前：20261214 教育部函；12/23 前：新生命 12 月單據、會費收款進度；12/24 前：113–115 年度財報位置'],
- ['問理事長仙美帳冊進度','決定理監事會議要 12 月開還是順延到 1 月'],
- ['做交接確認單','每項一列，世峰簽收、芊樂確認，第 3 天用']
+ ['給芊樂看排程，發日曆邀請','三天都邀世峰和芊樂：12/22 10:00–12:00、12/23 14:00–16:30、12/24 14:00–16:00'],
+ ['分享雲端「國教盟交接」資料夾','裡面有排程、SOP、帳號清單、聯絡人表、確認單，分享給世峰和芊樂'],
+ ['補完 SOP 和交接確認單','SOP 補上標「請睿澤補」的地方；確認單第 3 天總驗收用'],
+ ['填好帳號清單（不寫密碼）','平台、帳號、用途、綁定的信箱或手機'],
+ ['照日期補資料','12/22 前：教育部函（12/14）。12/23 前：新生命 12 月單據、會費收款進度。12/24 前：113–115 年度財報在哪']
 ];
-const KEY='gjm-prep-v1';let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
-const pl=document.getElementById('prepList');
+const KEY='gjm-prep-v2';let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const N=prep.length,pl=document.getElementById('prepList');
 pl.innerHTML=prep.map((p,i)=>`<label class="ck" for="p${i}"><input type="checkbox" id="p${i}"><div><b>${i+1}. ${p[0]}</b><span>${p[1]}</span></div></label>`).join('');
-const upd=()=>{let n=0;prep.forEach((p,i)=>{const c=document.getElementById('p'+i);c.closest('.ck').classList.toggle('done',c.checked);if(c.checked)n++});document.getElementById('pt').textContent=n+' / 8 完成';document.getElementById('pb').style.width=(n/8*100)+'%'};
+const upd=()=>{let n=0;prep.forEach((p,i)=>{const c=document.getElementById('p'+i);c.closest('.ck').classList.toggle('done',c.checked);if(c.checked)n++});document.getElementById('pt').textContent=`${n} / ${N} 完成`;document.getElementById('pb').style.width=(n/N*100)+'%'};
 prep.forEach((p,i)=>{const c=document.getElementById('p'+i);c.checked=!!st[i];c.addEventListener('change',()=>{st[i]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd()})});
 upd();
 
 const ses=[
- {w:'12/22',t:'第 1 天・共通基礎＋會務收發',m:'（二）上午 10:00–12:00，帳號部分當面',tags:['#39 帳號權限','#40 公版檔案','#41 命名歸檔','#42 聯絡人','#5 公文收發','#6 會議邀請與出席','#8 會員名冊'],
-  talk:['帳號一個一個登入給他看，密碼當面給','雲端資料夾走一遍：國教盟各資料夾放什麼；命名規則 YYYYMMDD活動名稱','聯絡人誰是誰、什麼事找誰','公文從收到、建資料夾到回覆的流程','會議邀請誰決定去、怎麼回；會員名冊什麼時候更新'],
-  prep:['帳號清單、聯絡人表','資料夾導覽順序','先補齊 20261214 教育部函','近三個月的公文和邀請當範例、名冊最新版'],
-  ok:['每個帳號自己登入成功','自己存一份檔案到正確位置、名字正確','自己歸檔一件公文、擬一封邀請回覆']},
- {w:'12/23',t:'第 2 天・會費＋帳務',m:'（三）下午 14:00–16:30',tags:['#10 116 年度會費通知與追蹤','#3 匯款支出明細＋憑證','#4 新生命請款＋憑證'],
-  talk:['會費：通知怎麼寄、寄給誰；收款怎麼對、未繳怎麼催','帳務：用 2026_11 月份當範例，從單據到明細走一遍','憑證怎麼掃、怎麼命名、放哪裡'],
-  prep:['會費通知檔、已寄已收名單','2026_11 月份完整檔案','12 月單據先收齊'],
-  ok:['整理出未繳名單、排好 1 月催繳時間','講得出帳務完整流程','1/4–1/8 自己建 12 月份']},
- {w:'12/24',t:'第 3 天・兩大會議＋總驗收',m:'（四）下午 14:00–16:00，芊樂一定在場',tags:['#11 理監事會議（含財報）','#12 會員大會（含財報）','交接確認單','#1 新聞週報、#7 工作會議（已在做）'],
-  talk:['理監事會議：工作紀要、簡報、財報怎麼準備；這次要等仙美帳冊，可能 1 月實體開','會員大會：3 月召開（改選），從年度工作計畫倒推時程','最後 30 分鐘總驗收：確認單逐項打勾，說清楚 1/1 起日間歸世峰、夜間暫由睿澤，以及 1 月怎麼陪跑'],
-  prep:['9/17 理監事會資料、3/11 會員大會資料','財報放哪（113–115 年度要先找到）','交接確認單','對外通知訊息（窗口換人），先給理事長看過'],
-  ok:['列出理監事會議準備清單、排出會員大會倒推時程','世峰簽收、芊樂確認','對外通知發出']}
+ {w:'12/22',m:'星期二上午<br>10:00–12:00',t:'第 1 天・共通基礎＋會務收發',tags:['#39 帳號權限','#40 公版檔案','#41 命名歸檔','#42 聯絡人','#5 公文收發','#6 會議邀請','#8 會員名冊'],
+  talk:['帳號逐一登入示範，密碼當面給','雲端資料夾走一遍，命名規則是「YYYYMMDD活動名稱」','聯絡人：誰是誰、什麼事找誰','公文：收到、歸檔到回覆','會議邀請怎麼決定、怎麼回；名冊何時更新'],
+  prep:['帳號清單、聯絡人表','12/14 教育部函','近三個月的公文和邀請當範例','名冊最新版'],
+  ok:['每個帳號自己登入成功','自己存一份檔案，位置和檔名都對','自己歸檔一件公文、擬一封邀請回覆']},
+ {w:'12/23',m:'星期三下午<br>14:00–16:30',t:'第 2 天・會費＋帳務',tags:['#10 116 年度會費','#3 匯款支出明細','#4 新生命請款'],
+  talk:['會費：通知寄給誰、怎麼對帳、怎麼催繳','帳務：拿 11 月份當範例，從單據做到明細','憑證怎麼掃、怎麼命名、放哪裡'],
+  prep:['會費通知檔、已寄和已收名單','11 月份完整檔案','12 月單據'],
+  ok:['整理出未繳名單，排好 1 月催繳','講得出帳務完整流程','1/4–1/8 自己做 12 月份']},
+ {w:'12/24',m:'星期四下午<br>14:00–16:00<br>芊樂一定在場',t:'第 3 天・兩大會議＋總驗收',tags:['#11 理監事會議','#12 會員大會','交接確認單','#1 新聞週報、#7 工作會議（已在做）'],
+  talk:['理監事會議：工作紀要、簡報、財報怎麼備；要等仙美的帳冊，可能 1 月實體開','會員大會：3 月開，要改選，從年度計畫倒推時程','最後 30 分鐘總驗收：確認單逐項打勾，講清楚 1/1 起的分工和 1 月怎麼陪跑'],
+  prep:['9/17 理監事會、3/11 會員大會的資料','113–115 年度財報','交接確認單','對外通知草稿（先給理事長看）'],
+  ok:['列出理監事會議準備清單','排出會員大會倒推時程','確認單由世峰簽收、芊樂確認']}
 ];
-document.getElementById('sesList').innerHTML=ses.map(s=>`<article class="ses"><div class="when">${s.w}<small>${s.m}</small></div><div><h3>${s.t}</h3><div>${s.tags.map(x=>`<span class="tag">${x}</span>`).join('')}</div><div class="cols"><div><h4>當天講什麼</h4><ul>${s.talk.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>你先準備</h4><ul>${s.prep.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>世峰要做到</h4><ul>${s.ok.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div></article>`).join('');
+document.getElementById('sesList').innerHTML=ses.map(s=>`<article class="ses"><div class="when">${s.w}<small>${s.m}</small></div><div><h3>${s.t}</h3><div>${s.tags.map(x=>`<span class="tag">${x}</span>`).join('')}</div><div class="cols"><div><h4>當天講什麼</h4><ul>${s.talk.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>睿澤先準備</h4><ul>${s.prep.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="ok"><h4>世峰要做到</h4><ul>${s.ok.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div></article>`).join('');
 }
 </script>
 </body>
